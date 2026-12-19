@@ -6,8 +6,10 @@ body{
   flex-direction: column;
   background-color: rgb(90, 90, 90);
 }
-button{
-  color: black;
+button {
+  -webkit-appearance: none;
+  appearance: none;
+  color: #000000 !important;
 }
 #pretraga{
   margin-top: 20px;
