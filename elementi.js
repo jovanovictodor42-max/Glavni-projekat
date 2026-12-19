@@ -1,0 +1,10 @@
+export const lista = document.querySelector("#lista-proizvoda");
+export const dugme = document.querySelector("#btn-jeftinije");
+export const dodaj = document.querySelector("#button");
+export let ulazCena = document.querySelector("#cena");
+export let ulaz = document.querySelector("#proizvod");
+export let zbir = document.querySelector("#ukupno");
+export const search = document.querySelector("#pretraga");
+export const sve = document.querySelector("#prikazisve");
+export const sortj = document.querySelector("#sortjef");
+export const sorts = document.querySelector("#sortskup");

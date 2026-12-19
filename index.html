@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <title>Unos Proizvoda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glavna">
+    <h1>Unos Proizvoda</h1>
+    <label for="proizvod">Unesi naziv proizvoda:</label><br>
+    <input type="text" id="proizvod" name="proizvod"><br><br>
+
+    <label for="cena">Unesi cenu proizvoda:</label><br>
+    <input type="number" id="cena" name="cena"><br><br>
+
+    <button id="button" type="button">Dodaj</button><br>
+    </div>
+
+    
+    <!--Kutija za pretragu -->
+    <div id="kutija-pretraga">
+    <input type="text" id="pretraga" placeholder="Pretraži proizvode...">
+    <h2 id="ukupno">Ukupno: 0 din</h2>
+    </div><br>
+
+
+    <!-- Dugme za filtriranje -->
+     <div id="dugmici">
+    <span>Konfiguracija pretrage:</span>
+    <button id="btn-jeftinije">Prikaži samo ispod 5000 din</button>
+    <button id="prikazisve">Prikazi sve</button>
+    <button id="sortjef">Sortiraj od najjeftinijeg</button>
+    <button id="sortskup">Sortiraj od najskupljeg</button>
+    </div>
+
+
+    <!-- Ovde će JS ubaciti kartice -->
+    <div id="lista-proizvoda"></div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
